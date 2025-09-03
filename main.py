@@ -66,4 +66,6 @@ def home():
     return "<h1>TTS API is running!</h1>"
 
 if __name__ == '__main__':
-    app.run(port=int(os.environ.get('PORT', 5000)))
+    # Render یا سایر هاست‌ها از متغیر محیطی PORT استفاده می‌کنن
+    port = int(os.environ.get('PORT', 10000))
+    app.run(host='0.0.0.0', port=port)
